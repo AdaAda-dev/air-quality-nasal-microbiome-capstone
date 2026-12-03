@@ -4,9 +4,9 @@
 
 **How Air Quality Affects the Nose's Microbial Community**
 
-\[Adanna Chiori, Ayodapo Shodiya, Benjamin Hays, Luxurie Mills, Madji Lodoumgoto \]  \|  \[BIOT 670I\]
+\[Adanna Chiori — capstone team project (team of five); full final report available on request \]  \|  \[BIOT 670I\]
 
-University of Maryland Global Campus  •  Project Mentor: Dr. Jabbour  •  9/1/2026
+University of Maryland Global Campus  •  Project Mentor: faculty mentor  •  9/1/2026
 
 # **1\. Project Goal and Objectives**
 
@@ -28,7 +28,7 @@ The team's specific objectives are to:
 
 Prior research demonstrates active, ongoing interest in the air quality–nasal microbiome relationship. A 2024 randomised crossover trial found that short-term traffic-related air pollution exposure significantly increased nasal microbial richness and diversity in healthy young adults, with enrichment of Firmicutes, Bacteroidota, and Actinobacteriota. A nasal microbiome-wide association study of adolescents (Project Viva cohort) linked short- and medium-term PM2.5, NO2, and temperature exposure to shifts in over a dozen bacterial genera, several also tied to wheezing, hay fever, and lung function; NO2 was negatively associated with Staphylococcus and Corynebacterium abundance. A Milan-based pediatric study (MAPS MI) similarly found that seasonal black carbon and VOC exposure reshaped children's nasal microbiota, with winter exposure reducing diversity and favoring Moraxella dominance.
 
-Collectively, this work establishes that the nasal microbiome is environmentally responsive and may serve as an early biomarker of pollution exposure and a possible mediator of pollution-related respiratory disease risk. This project fits into Dr. Jabbour's broader research strategy of characterizing environment–microbiome–health interactions, contributing exploratory, hypothesis-generating data toward larger, longitudinal studies on air quality and respiratory microbiome health.
+Collectively, this work establishes that the nasal microbiome is environmentally responsive and may serve as an early biomarker of pollution exposure and a possible mediator of pollution-related respiratory disease risk. This project fits into the mentor's broader research strategy of characterizing environment–microbiome–health interactions, contributing exploratory, hypothesis-generating data toward larger, longitudinal studies on air quality and respiratory microbiome health.
 
 # **3\. Updated Objectives, Research Approach, Tools, and Anticipated Challenges**
 
@@ -59,11 +59,11 @@ Following the Kickoff Meeting, the team refined its objectives toward a feasible
 
 * Reference literature and prior datasets (e.g., Project Viva, MAPS MI) to benchmark methodology and interpret findings
 
-* UMGC library databases and Dr. Jabbour's guidance for methodological and domain expertise
+* UMGC library databases and the mentor's guidance for methodological and domain expertise
 
 ***Anticipated Problems***
 
-* Sample size/access: securing enough nasal samples (or an adequate secondary dataset) in time may be difficult; contingency options will be discussed with Dr. Jabbour.
+* Sample size/access: securing enough nasal samples (or an adequate secondary dataset) in time may be difficult; contingency options will be discussed with the mentor.
 
 * Confounding variables: smoking status, recent illness, indoor air quality, and seasonal allergies can independently affect the nasal microbiome and must be documented.
 
@@ -77,29 +77,29 @@ Project work has been divided into three sub-projects reflecting distinct skill 
 
 | Team Member | Sub-Project / Component | Key Tasks |
 | :---- | :---- | :---- |
-| Madji | Literature Review  | Review existing nasal microbiome/air pollution studies; identify and validate air quality data sources (PM2.5, NO2, O3, VOC indices); draft background section |
-| Dapo |  Air Quality Data Sourcing | Retrieve historical PM2.5, PM10, and NO2 data from EPA AQS/AirData; clean monitoring records; define exposure windows; match pollution measurements to sample locations and dates |
+| Team member | Literature Review  | Review existing nasal microbiome/air pollution studies; identify and validate air quality data sources (PM2.5, NO2, O3, VOC indices); draft background section |
+| Team member |  Air Quality Data Sourcing | Retrieve historical PM2.5, PM10, and NO2 data from EPA AQS/AirData; clean monitoring records; define exposure windows; match pollution measurements to sample locations and dates |
 | Adanna | Laboratory Coordination & Data set Management | Coordinate nasal swab collection protocol; liaise with sequencing lab/partner; manage chain-of-custody for samples; draft methods section identify the sequencing datasets, clean it, and prepare it to be integrated with the air quality data |
-| Luxurie | Bioinformatics Processing  | Process 16S rRNA sequencing output; run diversity and compositional analyses; correlate microbial community shifts with air quality categories; draft results section |
-| Ben | Statistical Analysis and Visualization | Run alpha/beta diversity and genus-level abundance models against air quality exposure; produce figures/tables; draft results section. |
-| All Team Members | Client Coordination & Reporting | Attend mentor meetings with Dr. Jabbour; maintain shared documentation; co-author final report, conclusions, and presentation |
+| Team member | Bioinformatics Processing  | Process 16S rRNA sequencing output; run diversity and compositional analyses; correlate microbial community shifts with air quality categories; draft results section |
+| Team member | Statistical Analysis and Visualization | Run alpha/beta diversity and genus-level abundance models against air quality exposure; produce figures/tables; draft results section. |
+| All Team Members | Client Coordination & Reporting | Attend mentor meetings with the mentor; maintain shared documentation; co-author final report, conclusions, and presentation |
 
 # **5\. Timeline**
 
 | Week | Course milestone | Planned project activities and deliverables |
 | :---- | :---- | :---- |
-| Week 1 | Project Selection and Kickoff Preparation | Review the project requirements, select a project of choice, and prepare questions for Dr. Jabbour. |
-| Week 2 | Kickoff Meeting and Capstone Planning | Meet with Dr. Jabbour to confirm the project scope, research goals, data sources, methods, and team responsibilities. |
+| Week 1 | Project Selection and Kickoff Preparation | Review the project requirements, select a project of choice, and prepare questions for the mentor. |
+| Week 2 | Kickoff Meeting and Capstone Planning | Meet with the mentor to confirm the project scope, research goals, data sources, methods, and team responsibilities. |
 | Week 3 | Detailed Project Outline | Complete and submit the Detailed Project Outline. Begin searching for nasal microbiome and air-quality data. |
 | Week 4 | Dataset Evaluation and Preliminary Data Acquisition | Review available microbiome datasets and select the most suitable one. Begin collecting PM2.5, PM10, and NO2 data. |
-| Week 5 | Project Status Presentation | Present the team’s progress, selected datasets, proposed methods, challenges, and next steps. Use feedback to update the project plan. |
+| Week 5 | Project Status Presentation | Present the team's progress, selected datasets, proposed methods, challenges, and next steps. Use feedback to update the project plan. |
 | Week 6 | Data Collection and Processing | Download and clean the microbiome and air-quality data. Begin matching samples with pollution measurements by location and date. |
 | Week 7 | Bioinformatics and Data Integration | Process the sequencing data using QIIME 2\. Perform quality control, denoising, chimera removal, and taxonomic classification. |
 | Week 8 | Individual Contributions | Submit the Individual Contribution assignment. Complete data processing and begin exploring microbial diversity and pollution patterns. |
-| Week 9 | Statistical Analysis and Report Integration | Combine the team’s work and analyze alpha diversity, beta diversity, community composition, and pollution-associated taxa. |
+| Week 9 | Statistical Analysis and Report Integration | Combine the team's work and analyze alpha diversity, beta diversity, community composition, and pollution-associated taxa. |
 | Week 10 | Results Interpretation and Final Report Drafting | Complete the analysis, create figures and tables, interpret the results, and continue writing the final report. |
 | Week 11 | Final Report Submission and Presentation Preparation | Review, edit, and submit the Final Report. Complete the presentation slides and practice the team presentation. |
-| Week 12 | Final Project Presentation | Present the project’s background, methods, results, limitations, and conclusions. Submit the final presentation and peer evaluations. |
+| Week 12 | Final Project Presentation | Present the project's background, methods, results, limitations, and conclusions. Submit the final presentation and peer evaluations. |
 
 # 
 
@@ -131,7 +131,7 @@ Project work has been divided into three sub-projects reflecting distinct skill 
 
 # **Anticipated Challenges**
 
-# Several challenges are anticipated in this component of the project. Securing an adequate number of nasal samples, or an adequate secondary dataset, within the course timeline may prove difficult, and contingency options — including a smaller comparison design or a fully secondary-data approach — will be discussed with Dr. Jabbour if recruitment or dataset access falls short. Confounding variables such as smoking status, recent respiratory illness, indoor air quality, and seasonal allergies can independently shift nasal microbial composition and must be documented for every sample or participant record so they can later be adjusted for statistically. External sequencing turnaround time introduces schedule risk, which the team has addressed by building buffer time into the project timeline. Finally, any collection of biological samples or personal exposure data must follow applicable ethical guidelines and course human-subjects requirements before collection begins, and this approval process will be initiated as early as possible to avoid delaying downstream work.
+# Several challenges are anticipated in this component of the project. Securing an adequate number of nasal samples, or an adequate secondary dataset, within the course timeline may prove difficult, and contingency options — including a smaller comparison design or a fully secondary-data approach — will be discussed with the mentor if recruitment or dataset access falls short. Confounding variables such as smoking status, recent respiratory illness, indoor air quality, and seasonal allergies can independently shift nasal microbial composition and must be documented for every sample or participant record so they can later be adjusted for statistically. External sequencing turnaround time introduces schedule risk, which the team has addressed by building buffer time into the project timeline. Finally, any collection of biological samples or personal exposure data must follow applicable ethical guidelines and course human-subjects requirements before collection begins, and this approval process will be initiated as early as possible to avoid delaying downstream work.
 
 # **Conclusion and Integration with Team Workstreams**
 
@@ -141,7 +141,7 @@ Project work has been divided into three sub-projects reflecting distinct skill 
 
 # **6\. Confidentiality Note**
 
-No commercially sensitive information or materials subject to a CDA/NDA are currently anticipated. Should Dr. Jabbour identify proprietary data sources or unpublished methods during the project, the team will acknowledge that agreement explicitly here and handle the material accordingly.
+No commercially sensitive information or materials subject to a CDA/NDA are currently anticipated. Should the mentor identify proprietary data sources or unpublished methods during the project, the team will acknowledge that agreement explicitly here and handle the material accordingly.
 
 # 
 
@@ -154,4 +154,3 @@ Perez-Garcia, J., Bozack, A. K., Rifas-Shiman, S. L., Zhou, Y., Sordillo, J., Co
 \[Author(s) TBD\]. (2025). Short-term personal exposure to multiple air pollutants affects nasal microbiota in school-age children. Science of the Total Environment. As reported in: Air pollution reshapes children's nasal microbiome and reduces diversity in winter. News-Medical.
 
 \[Author(s) TBD\]. (2025). Effects of short-term traffic-related air pollution exposure on nasal microbiome in young healthy adults: A randomized crossover controlled trial. \[Journal name TBD\].
-
