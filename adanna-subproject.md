@@ -1,6 +1,6 @@
 # My Sub-Project: Laboratory Coordination & Dataset Management
 
-*Adanna Chiori — component write-up for "How Air Quality Affects the Nose's Microbial Community," BIOT 670I capstone, University of Maryland Global Campus, September 2026. Team: Adanna Chiori, Ayodapo Shodiya, Benjamin Hays, Luxurie Mills, Madji Lodoumgoto. Mentor: Dr. Jabbour.*
+*Adanna Chiori — component write-up for "How Air Quality Affects the Nose's Microbial Community," BIOT 670I capstone, University of Maryland Global Campus, September 2026. A team capstone project (team of five). The team's full final report is available on request.*
 
 *This write-up is drawn from the team's Detailed Project Outline (see `project-outline.md` in this repository), which assigns me the Laboratory Coordination & Dataset Management sub-project.*
 
@@ -22,7 +22,7 @@ This work is foundational rather than incidental. Errors introduced at the point
 
 ## Anticipated challenges
 
-- **Sample size and access:** securing enough nasal samples — or an adequate secondary dataset — within the course timeline may be difficult; contingency options (a smaller comparison design, or a fully secondary-data approach) are to be discussed with Dr. Jabbour.
+- **Sample size and access:** securing enough nasal samples — or an adequate secondary dataset — within the course timeline may be difficult; contingency options (a smaller comparison design, or a fully secondary-data approach) are to be discussed with the project mentor.
 - **Confounding:** smoking status, recent respiratory illness, indoor air quality, and seasonal allergies can independently shift nasal microbial composition, and must be documented for every record so they can be adjusted for statistically.
 - **Sequencing turnaround:** external lab timelines introduce schedule risk; buffer time is built into the project schedule.
 - **Ethics and privacy:** any collection of biological samples or personal exposure data must follow applicable ethical guidelines and course human-subjects requirements before collection begins.
